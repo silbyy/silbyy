@@ -1,6 +1,6 @@
 ## Hi thereee, I'm Velat! 🙌
 
-I am a **4rd year Software Engineering student** with a deep interest in **Data Science** and **AI-driven automations**. My goal is to build intelligent systems that transform raw data into high-value business insights.
+I am a **4th year Software Engineering student** with a deep interest in **Data Science** and **AI-driven automations**. My goal is to build intelligent systems that transform raw data into high-value business insights.
 
 ### 🧑‍💻 Tech Stack & Skills
 - **Programming Languages:** Python (Advanced), Java (OOP Principles)
